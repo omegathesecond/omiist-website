@@ -1,0 +1,12 @@
+desktop http 200 title OMIIST — Omevision Institute of Innovation, Science and Technology
+desktop dimensions {"width":1440,"viewport":1440}
+desktop nav ["Research","About","Programs","Apply"]
+desktop links [{"text":"RESEARCH","href":"#research"},{"text":"ABOUT","href":"#about"},{"text":"PROGRAMS","href":"#programs"},{"text":"APPLY","href":"#apply"},{"text":"EXPLORE PROGRAMS","href":"#programs"},{"text":"OUR RESEARCH","href":"#research"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"APPLY NOW","href":"#"},{"text":"AI & ML Lab","href":"#"},{"text":"FinTech Lab","href":"#"},{"text":"EdTech Lab","href":"#"},{"text":"Publications","href":"#"},{"text":"Fellowship","href":"#"},{"text":"Internships","href":"#"},{"text":"Summer Institute","href":"#"},{"text":"Partners","href":"#"},{"text":"Contact","href":"#"},{"text":"Careers","href":"#"},{"text":"Press","href":"#"},{"text":"Omevision","href":"#"},{"text":"TWITTER","href":"#"},{"text":"LINKEDIN","href":"#"},{"text":"GITHUB","href":"#"}]
+desktop apply {"before":"https://omiist.com/","after":"https://omiist.com/#","scrollY":682}
+desktop errors []
+mobile http 200 title OMIIST — Omevision Institute of Innovation, Science and Technology
+mobile dimensions {"width":495,"viewport":390}
+mobile nav ["Research","About","Programs","Apply"]
+mobile links [{"text":"Research","href":"#research"},{"text":"About","href":"#about"},{"text":"Programs","href":"#programs"},{"text":"Apply","href":"#apply"},{"text":"EXPLORE PROGRAMS","href":"#programs"},{"text":"OUR RESEARCH","href":"#research"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"EXPLORE LAB","href":"#"},{"text":"APPLY NOW","href":"#"},{"text":"AI & ML Lab","href":"#"},{"text":"FinTech Lab","href":"#"},{"text":"EdTech Lab","href":"#"},{"text":"Publications","href":"#"},{"text":"Fellowship","href":"#"},{"text":"Internships","href":"#"},{"text":"Summer Institute","href":"#"},{"text":"Partners","href":"#"},{"text":"Contact","href":"#"},{"text":"Careers","href":"#"},{"text":"Press","href":"#"},{"text":"Omevision","href":"#"},{"text":"TWITTER","href":"#"},{"text":"LINKEDIN","href":"#"},{"text":"GITHUB","href":"#"}]
+mobile apply {"before":"https://omiist.com/","after":"https://omiist.com/#","scrollY":2102}
+mobile errors []
